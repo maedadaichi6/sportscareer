@@ -32,8 +32,8 @@
     font-family="'Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans JP',sans-serif"
     font-size="18" font-weight="900" fill="#1a2e5a">キャリア</text>
 
-  <!-- Text: ラボ (accent, orange) -->
-  <text x="158" y="37"
+  <!-- Text: の教科書 (accent, orange) -->
+  <text x="124" y="37"
     font-family="'Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans JP',sans-serif"
-    font-size="18" font-weight="900" fill="#e8510e">ラボ</text>
+    font-size="18" font-weight="900" fill="#e8510e">の教科書</text>
 </svg>
