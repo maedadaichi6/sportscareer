@@ -10,12 +10,12 @@
   gtag('config', 'G-02W1KC20NZ');
 </script>
   <meta charset="UTF-8">
-  <meta name="application-name" content="体育会キャリアラボ">
+  <meta name="application-name" content="体育会キャリアの教科書">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>コラム | 体育会キャリアラボ</title>
+  <title>コラム | 体育会キャリアの教科書</title>
   <meta name="description" content="">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="体育会キャリアラボ">
+  <meta property="og:site_name" content="体育会キャリアの教科書">
   <meta property="og:title" content="">
   <meta property="og:description" content="">
   <meta property="og:image" content="https://taiikukai.career-kyokasho.com/images/ogp.png">
@@ -126,15 +126,10 @@
 </head>
 <body>
 
-<header class="site-header"><script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-02W1KC20NZ');
-</script>
+<header class="site-header">
   <div class="container">
     <div class="header-inner">
-      <a href="../index.html" class="site-logo"><img src="../images/logo.png" alt="体育会キャリアラボ" height="40"></a>
+      <a href="../index.html" class="site-logo"><img src="../images/logo.png" alt="体育会キャリアの教科書" height="40"></a>
       <nav class="site-nav" id="siteNav">
         <a href="../index.html">ランキング</a>
         <a href="../hikaku.html">比較表</a>
@@ -180,7 +175,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="footer-logo">体育会<span>キャリアラボ</span></div>
+        <div class="footer-logo">体育会<span>キャリアの教科書</span></div>
         <p class="footer-desc">体育会出身・アスリート経験者の第二新卒転職を支援するエージェント比較メディア。</p>
       </div>
       <div class="footer-col">
@@ -205,7 +200,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 体育会キャリアラボ</span>
+      <span>&copy; 2026 体育会キャリアの教科書</span>
       <span>本サイトはアフィリエイト広告（PR）を利用しています</span>
     </div>
   </div>
@@ -239,11 +234,11 @@
     })
     .then(article => {
       const pageUrl = `https://taiikukai.career-kyokasho.com/column/article.html?id=${id}`;
-      document.title = `${article.title} | 体育会キャリアラボ`;
+      document.title = `${article.title} | 体育会キャリアの教科書`;
 
       // メタタグ・OGP動的設定
       document.querySelector('meta[name="description"]').setAttribute('content', article.description || article.title);
-      document.querySelector('meta[property="og:title"]').setAttribute('content', article.title + ' | 体育会キャリアラボ');
+      document.querySelector('meta[property="og:title"]').setAttribute('content', article.title + ' | 体育会キャリアの教科書');
       document.querySelector('meta[property="og:description"]').setAttribute('content', article.description || '');
       const ogImage = (article.thumbnail && article.thumbnail.url) || article.image_url;
       if (ogImage) document.querySelector('meta[property="og:image"]').setAttribute('content', ogImage);
@@ -260,8 +255,8 @@
             "description": article.description || '',
             "datePublished": pubDate,
             "dateModified": article.updatedAt || pubDate,
-            "author": { "@type": "Organization", "name": "体育会キャリアラボ編集部", "url": "https://taiikukai.career-kyokasho.com/" },
-            "publisher": { "@type": "Organization", "name": "体育会キャリアラボ", "logo": { "@type": "ImageObject", "url": "https://taiikukai.career-kyokasho.com/images/ogp.png" } },
+            "author": { "@type": "Organization", "name": "体育会キャリアの教科書編集部", "url": "https://taiikukai.career-kyokasho.com/" },
+            "publisher": { "@type": "Organization", "name": "体育会キャリアの教科書", "logo": { "@type": "ImageObject", "url": "https://taiikukai.career-kyokasho.com/images/ogp.png" } },
             "image": (article.thumbnail && article.thumbnail.url) || article.image_url || "https://taiikukai.career-kyokasho.com/images/ogp.png",
             "mainEntityOfPage": { "@type": "WebPage", "@id": pageUrl }
           },
@@ -298,7 +293,7 @@
         <h1 class="article-title" style="font-size:1.25rem;word-break:break-all;overflow-wrap:break-word;max-width:100%;line-height:1.6;letter-spacing:0.01em;">${article.title}</h1>
         <div class="article-meta-row">
           <span>📅 ${formatDate(article.publishedAt || article.createdAt)}</span>
-          <span>👤 体育会キャリアラボ編集部</span>
+          <span>👤 体育会キャリアの教科書編集部</span>
         </div>
         <div class="article-body" style="font-size:0.95rem;line-height:1.85;letter-spacing:0.02em;">${article.body}</div>
       `;
